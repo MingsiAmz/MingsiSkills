@@ -1,0 +1,24 @@
+# Python / local test scratch
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.venv/
+test-scratch/
+.test-tmp/
+
+# Editors / operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Never commit local build output, credentials or signing material
+build/
+.gradle/
+run/
+*.jks
+*.keystore
+local.properties
+.env

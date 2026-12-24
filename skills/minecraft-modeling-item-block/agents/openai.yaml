@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft 物品与生物建模"
+  short_description: "用 Blockbench 制作低组件像素物品与带骨骼的生物，重绘贴图、制作行走循环并验证导出"
+  default_prompt: "使用 $minecraft-modeling-item-block 制作或修正 Minecraft 物品或生物模型。先核对运行时、预算和动画载体，再完成几何、像素 UV、贴图、动画与可回读的验证。"
