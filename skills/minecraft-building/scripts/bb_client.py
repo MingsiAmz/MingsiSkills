@@ -10,7 +10,7 @@ class Client:
             raise ValueError('Helper supports unauthenticated loopback HTTP only; use connected tools for remote/authenticated MCP')
         self.url,self.timeout,self.max_bytes = url,timeout,max_bytes
         self.session = None; self.protocol = None; self.seq = 0
-        self.info = self.call('initialize', {'protocolVersion':'2025-03-26','capabilities':{},'clientInfo':{'name':'minecraft-modeling-item','version':'1.0.0'}})
+        self.info = self.call('initialize', {'protocolVersion':'2025-03-26','capabilities':{},'clientInfo':{'name':'minecraft-building','version':'1.0.0'}})
         self.protocol = self.info.get('protocolVersion')
         self.notify('notifications/initialized', {})
 

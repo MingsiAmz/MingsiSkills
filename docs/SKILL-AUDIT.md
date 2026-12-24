@@ -1,6 +1,6 @@
 # MingsiSkills 技能审计与升级记录
 
-日期：2026-12-24。范围：原仓库的三个技能 `android-dev`、`neoforge-dev`、`minecraft-modeling-item-block`。方法是只读审阅正文、按 Agent Skills 规范检查包结构、实际运行 Minecraft 技能的离线工具/案例、记录目标运行时未实测项。Android/NeoForge 没有随仓库附带完整工程，因此下面的“已修正”指**文档层面改正**，不表示在真实 Android/NeoForge 工程中编译/启动通过；文中行号均指**审计前原文件**。
+日期：2026-12-24。范围：原仓库的三个技能 `android-dev`、`neoforge-dev`、Minecraft 建模技能（现名 `minecraft-building`）。方法是只读审阅正文、按 Agent Skills 规范检查包结构、实际运行 Minecraft 技能的离线工具/案例、记录目标运行时未实测项。Android/NeoForge 没有随仓库附带完整工程，因此下面的“已修正”指**文档层面改正**，不表示在真实 Android/NeoForge 工程中编译/启动通过；文中行号均指**审计前原文件**。
 
 ## 1. 规范与仓库结构
 
@@ -8,14 +8,14 @@
 
 | 发现（升级前） | 处置 |
 |---|---|
-| 三个技能散落根目录，不是标准多技能布局 | 迁入 `skills/android-dev/`、`skills/neoforge-dev/`、`skills/minecraft-modeling-item-block/`；不添加非必需的插件 marketplace manifest |
+| 三个技能散落根目录，不是标准多技能布局 | 迁入 `skills/android-dev/`、`skills/neoforge-dev/`、`skills/minecraft-building/`；不添加非必需的插件 marketplace manifest |
 | `android-dev`、`neoforge-dev` 使用非标准 camelCase `whenToUse`，严格校验器不认，宽松宿主可能直接忽略 | 把触发症状并入 `description`，删去 `whenToUse`；保留合法 `name`，补充 `license: MIT` |
-| Minecraft 原 frontmatter 名 `minecraft-modeling-item` 与文件夹 `minecraft-modeling-item-block` 不一致 | 统一为新版目录/名称 `minecraft-modeling-item-block`，描述扩展至物品、生物与刚体动画；保留原资产路径兼容 |
+| Minecraft 原 frontmatter 名 `minecraft-modeling-item` 与文件夹名不一致 | 初版统一为 `minecraft-modeling-item-block`，随后按用户要求将目录和名称改为 `minecraft-building`（中文定位：我的世界建模）；描述覆盖物品、方块、生物与刚体动画 |
 | 仓库缺根许可、入口与审计说明 | 新增 `LICENSE`（MIT）、根 `README.md`、`.gitignore` 与本报告 |
 
 校验：三个 `SKILL.md` 的 YAML 类 key 仅 `name`、`description`、`license`；name 与目录匹配、description 非空且小于 1024 字符；Minecraft 技能含原有生成/审核脚本、新增两个通用只读审计入口与可运行测试；包内无私有绝对路径或凭据。
 
-## 2. minecraft-modeling-item-block：从经验到可执行资产
+## 2. minecraft-building：从经验到可执行资产
 
 ### 实际升级
 

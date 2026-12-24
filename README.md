@@ -1,6 +1,6 @@
 # MingsiSkills
 
-## minecraft-modeling-item-block
+## minecraft-building
 
 - **建模与贴图**：在 Blockbench 中制作 Minecraft 物品、武器、工具、方块装饰、生物、实体与 NPC；完成低组件建模、逐面 UV、像素画贴图、材质分区与发光细节。
 - **重绘与排错**：重绘或重排图集贴图，提升像素密度、材质层次与发光表现；排查贴图错位、旧 UV、缓存未刷新等问题。

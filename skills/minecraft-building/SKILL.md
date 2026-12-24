@@ -1,5 +1,5 @@
 ---
-name: minecraft-modeling-item-block
+name: minecraft-building
 description: 在 Blockbench 中制作、复刻、修正和优化 Minecraft 物品、方块、生物/实体与 NPC 模型：接入建模 MCP，规划低组件几何和像素 UV 图集，重绘或优化贴图，设置刚体骨骼分组与循环行走/待机动画，并校验 Java/Bedrock 导出。用于武器工具、道具、Modded Entity、怪物和动画预览；不用于 Hytale、仅服务端插件或保证未实测的客户端兼容性。
 license: MIT
 ---

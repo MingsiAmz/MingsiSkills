@@ -1,4 +1,4 @@
-# minecraft-modeling-item-block
+# minecraft-building
 
 面向 Agent 的 Minecraft / Blockbench 建模与动画技能，可完成从设计、制作到校验的完整流程。
 
